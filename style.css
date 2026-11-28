@@ -1,0 +1,152 @@
+/* Basic styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: white;
+    color: #633d2e;
+    font-family: Georgia, serif;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar-brand {
+    color: #633d2e;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: #633d2e;
+}
+
+.nav-link:hover {
+    color: #ed4c9a;
+}
+
+/* Hero section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(rgba(255,255,255,0.2),
+    rgba(255,255,255,0.2)),
+    url("https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 75px;
+    color: #ed4c9a;
+    letter-spacing: 4px;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero p {
+    font-size: 22px;
+}
+
+/* Sections */
+.section-padding {
+    padding: 70px 20px;
+}
+
+.section-heading {
+    font-size: 40px;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.sub-heading {
+    font-size: 24px;
+}
+
+/* Text */
+.story-text {
+    color: #b96543;
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+.pink-text {
+    color: #ed4c9a;
+    font-size: 22px;
+}
+
+/* Images */
+.diary-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.place-card {
+    text-align: center;
+    background-color: white;
+    padding: 15px;
+    height: 100%;
+}
+
+.place-card img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.place-card h3 {
+    margin-top: 20px;
+    font-size: 30px;
+}
+
+.place-card p {
+    color: #b96543;
+    font-size: 20px;
+}
+
+/* Background */
+.light-bg {
+    background-color: #faf6f2;
+}
+
+/* Footer */
+footer {
+    background-color: #f1e5dc;
+    padding: 30px;
+    text-align: center;
+    font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .section-heading {
+        font-size: 30px;
+    }
+
+    .diary-image {
+        height: 250px;
+    }
+
+    .story-text {
+        font-size: 19px;
+    }
+}
